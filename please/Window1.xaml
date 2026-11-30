@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+	x:Class="please.Window1" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	Title="please"
+	Height="300"
+	Width="300"
+	Background="Transparent"
+	AllowsTransparency="True"
+	WindowStyle="None"
+	ResizeMode="NoResize"
+	AllowDrop="True"
+	ShowInTaskbar="False"
+	Topmost="True"
+	ShowActivated="False">
+	<Viewbox Stretch="Uniform">
+    	<Canvas x:Name="GameCanvas" Height="300" Width="300"/>
+	</Viewbox>
+</Window>

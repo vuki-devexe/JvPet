@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="please.png">
+	<!-- Created with Adobe Flash Professional version 15.0.0.173 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="idle0000" x="5" y="5" width="175" height="264"/>
+	<SubTexture name="jump0000" x="185" y="5" width="214" height="267"/>
+	<SubTexture name="picked up0000" x="404" y="5" width="316" height="260"/>
+	<SubTexture name="picked up0001" x="404" y="5" width="316" height="260"/>
+	<SubTexture name="picked up0002" x="5" y="277" width="316" height="260"/>
+	<SubTexture name="picked up0003" x="5" y="277" width="316" height="260"/>
+	<SubTexture name="sit0000" x="326" y="277" width="256" height="182"/>
+	<SubTexture name="walk0000" x="587" y="277" width="214" height="264"/>
+	<SubTexture name="walk0001" x="587" y="277" width="214" height="264"/>
+	<SubTexture name="walk0002" x="5" y="546" width="214" height="264"/>
+	<SubTexture name="walk0003" x="5" y="546" width="214" height="264"/>
+	<SubTexture name="walk0004" x="587" y="277" width="214" height="264"/>
+	<SubTexture name="walk0005" x="587" y="277" width="214" height="264"/>
+	<SubTexture name="walk0006" x="224" y="546" width="214" height="264"/>
+	<SubTexture name="walk0007" x="224" y="546" width="214" height="264"/>
+</TextureAtlas>
